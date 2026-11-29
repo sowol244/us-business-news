@@ -120,6 +120,51 @@
       "access": "unknown",
       "verification": "full",
       "collectedAt": "2026-11-28T00:07:14Z"
+    },
+    {
+      "source": "wsj",
+      "titleOriginal": "Americans Are More Exposed to the Stock Market Than Ever Before",
+      "titleKo": "미국 가계, 사상 최고 수준으로 주식시장에 노출",
+      "summaryKo": [
+        "미국 주식형 펀드에는 올해 4,500억 달러 넘는 자금이 유입됐고, 11월 18일까지도 1,410억 달러 이상이 들어왔습니다.",
+        "주식 비중이 높아진 미국 가계의 자산은 AI 관련 주식 변동과 장기 매도 위험에 더 민감해졌다고 WSJ는 분석했습니다."
+      ],
+      "url": "https://www.wsj.com/finance/stocks/us-stock-market-wealth-0caf5bac",
+      "publishedAt": "2026-11-28T02:00:00Z",
+      "access": "unknown",
+      "verification": "partial",
+      "id": "wsj:https://www.wsj.com/finance/stocks/us-stock-market-wealth-0caf5bac",
+      "collectedAt": "2026-11-29T00:03:53Z"
+    },
+    {
+      "source": "bloomberg",
+      "titleOriginal": "US Stocks Rebound as Traders Pile Into Battered Tech Shares",
+      "titleKo": "저가 매수세에 기술주 반등…미 증시 상승",
+      "summaryKo": [
+        "미국 증시는 추수감사절 휴장 뒤 다시 열린 금요일 거래에서 반등했고, S&P 500은 1.6%, 나스닥100은 2.6% 올랐습니다.",
+        "AI 붐 지속성에 대한 우려는 남아 있는 가운데 투자자들이 낙폭이 컸던 기술주를 매수했다고 Bloomberg는 전했습니다."
+      ],
+      "url": "https://bloomberg.com/news/articles/2026-11-27/us-stocks-set-to-bounce-as-risk-appetite-returns-after-holiday",
+      "publishedAt": "2026-11-27T07:56:00Z",
+      "access": "unknown",
+      "verification": "partial",
+      "id": "bloomberg:https://bloomberg.com/news/articles/2026-11-27/us-stocks-set-to-bounce-as-risk-appetite-returns-after-holiday",
+      "collectedAt": "2026-11-29T00:03:53Z"
+    },
+    {
+      "source": "ap",
+      "titleOriginal": "Jobs and how consumers and businesses feel about the economy will be in focus this week",
+      "titleKo": "고용·기업·소비자 심리 지표, 다가오는 한 주 미국 경제 가늠자",
+      "summaryKo": [
+        "고용·실업수당·제조업·서비스업과 소비자 심리 지표가 다음 주 발표될 예정이라고 AP는 전했습니다.",
+        "높은 물가가 가계와 기업 부담을 키우는 가운데, 고용은 완만한 증가세와 둔화 신호가 함께 나타나고 있다고 보도했습니다."
+      ],
+      "url": "https://apnews.com/article/jobs-consumer-sentiment-services-manufacturing-inflation-5afaa3815f4e852e12f750fb4f983471",
+      "publishedAt": "2026-11-27T18:14:05Z",
+      "access": "free",
+      "verification": "full",
+      "id": "ap:https://apnews.com/article/jobs-consumer-sentiment-services-manufacturing-inflation-5afaa3815f4e852e12f750fb4f983471",
+      "collectedAt": "2026-11-29T00:03:53Z"
     }
   ]
 }

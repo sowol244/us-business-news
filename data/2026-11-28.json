@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "kind": "news",
+  "date": "2026-11-28",
+  "articles": [
+    {
+      "source": "ft",
+      "titleOriginal": "AI agents are coming for big business",
+      "titleKo": "AI 에이전트, 기업 사업모델 전반에 변화 압박",
+      "summaryKo": [
+        "AI 에이전트가 보험·은행·소매·여행 등에서 소비자의 비교와 구매를 대신하면서, 고객의 관성에 기대온 기업과 중개업체의 사업모델을 흔들 수 있다고 분석했습니다.",
+        "금융·개인정보 접근이 커질수록 편의와 효용뿐 아니라 신뢰와 사생활 보호에 관한 우려도 커진다고 FT는 전했습니다."
+      ],
+      "url": "https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2",
+      "publishedAt": "2026-11-28T05:00:14Z",
+      "access": "paywall",
+      "verification": "partial",
+      "id": "ft:https://www.ft.com/content/c9de05b8-0916-436a-87fc-40337067b0d2",
+      "collectedAt": "2026-11-29T00:03:53Z"
+    },
+    {
+      "source": "wsj",
+      "titleOriginal": "The Newsletter Bonanza Is Slowing Down",
+      "titleKo": "뉴스레터 업계 성장 둔화…서브스택, 경쟁과 수익화 압박",
+      "summaryKo": [
+        "서브스택은 광고 사업 확대를 추진하지만 매출 성장세가 둔화했고, 경쟁사 비히브와 패트리언은 작가 영입을 강화하고 있다고 WSJ는 전했습니다.",
+        "뉴스레터 플랫폼들이 독자 관심과 구독자 증가 둔화를 겪으면서 광고·팟캐스트 등 수익원 확대를 추진하고 있습니다."
+      ],
+      "url": "https://www.wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a",
+      "publishedAt": "2026-11-28T12:00:00Z",
+      "access": "unknown",
+      "verification": "partial",
+      "id": "wsj:https://www.wsj.com/business/media/the-newsletter-bonanza-is-slowing-down-32a8ba0a",
+      "collectedAt": "2026-11-29T00:03:53Z"
+    },
+    {
+      "source": "reuters",
+      "titleOriginal": "The Week in Breakingviews: Sleeping agents",
+      "titleKo": "브레이킹뷰스 주간 분석: 주주와 경영진의 간극",
+      "summaryKo": [
+        "이번 주 칼럼은 엔비디아 이사회가 젠슨 황을 CEO로 복귀시킨 결정을 주주와 경영진 간 대리인 문제와 기업 지배구조 약화의 사례로 다뤘습니다.",
+        "미국 대통령의 압박이 복귀 결정에 영향을 미쳤으며, 이 선택이 기업과 이사회에 정치·평판 위험을 더할 수 있다고 분석했습니다."
+      ],
+      "url": "https://www.reuters.com/commentary/breakingviews/global-markets-breakingviews-2026-11-28/",
+      "publishedAt": "2026-11-28T15:52:00Z",
+      "access": "free",
+      "verification": "full",
+      "id": "reuters:https://www.reuters.com/commentary/breakingviews/global-markets-breakingviews-2026-11-28/",
+      "collectedAt": "2026-11-29T00:03:53Z"
+    }
+  ]
+}

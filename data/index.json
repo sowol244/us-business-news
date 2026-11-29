@@ -1,11 +1,15 @@
 {
   "schemaVersion": 1,
   "timeZone": "America/New_York",
-  "updatedAt": "2026-11-28T00:07:14Z",
+  "updatedAt": "2026-11-29T00:03:53Z",
   "issues": [
     {
+      "date": "2026-11-28",
+      "articleCount": 3
+    },
+    {
       "date": "2026-11-27",
-      "articleCount": 8
+      "articleCount": 11
     },
     {
       "date": "2026-11-26",
