@@ -47,6 +47,21 @@
       "verification": "full",
       "id": "reuters:https://www.reuters.com/commentary/breakingviews/global-markets-breakingviews-2026-11-28/",
       "collectedAt": "2026-11-29T00:03:53Z"
+    },
+    {
+      "source": "washpost",
+      "titleOriginal": "‘Triggered’ tech leaders wanted Jensen Huang back. They called JD Vance.",
+      "titleKo": "실리콘밸리 인사들, 젠슨 황 복귀 위해 백악관 접촉",
+      "summaryKo": [
+        "실리콘밸리 기술업계 인사들이 엔비디아 CEO 젠슨 황의 복귀를 위해 트럼프 행정부 고위 인사들에게 연락했다고 보도했습니다.",
+        "기사는 황의 복귀를 둘러싼 기업 지배구조와 AI 산업의 정치적 영향력을 분석했습니다."
+      ],
+      "url": "https://www.washingtonpost.com/technology/2026/11/28/how-silicon-valley-got-triggered-saved-jensen-huang/",
+      "publishedAt": "2026-11-28T10:00:00Z",
+      "access": "free",
+      "verification": "full",
+      "id": "washpost:https://www.washingtonpost.com/technology/2026/11/28/how-silicon-valley-got-triggered-saved-jensen-huang/",
+      "collectedAt": "2026-11-29T20:50:27Z"
     }
   ]
 }

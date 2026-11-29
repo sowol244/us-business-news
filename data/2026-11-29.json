@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "kind": "news",
+  "date": "2026-11-29",
+  "articles": [
+    {
+      "source": "washpost",
+      "titleOriginal": "Black Friday online spending climbs to $13.1 billion, data shows",
+      "titleKo": "온라인 블랙프라이데이 지출 131억 달러…전년보다 11.1% 증가",
+      "summaryKo": [
+        "미국의 블랙프라이데이 온라인 지출은 131억 달러로 전년보다 11.1% 늘었다고 Adobe 자료를 인용해 보도했습니다.",
+        "Adobe는 사이버먼데이 온라인 지출을 151억 달러로 예상했습니다."
+      ],
+      "url": "https://www.washingtonpost.com/business/2026/11/29/black-friday-online-spending-climbs-131-billion-data-shows/",
+      "publishedAt": "2026-11-29T14:30:00Z",
+      "access": "free",
+      "verification": "partial",
+      "id": "washpost:https://www.washingtonpost.com/business/2026/11/29/black-friday-online-spending-climbs-131-billion-data-shows/",
+      "collectedAt": "2026-11-29T20:50:27Z"
+    },
+    {
+      "source": "washpost",
+      "titleOriginal": "Regulators close United Fidelity Bank in largest U.S. bank failure since 2024",
+      "titleKo": "미 당국, 2024년 이후 최대 은행 파산…United Fidelity 폐쇄",
+      "summaryKo": [
+        "미 통화감독청이 United Fidelity Bank를 폐쇄했고 First Citizens가 예금과 자산을 인수한다고 FDIC가 밝혔습니다.",
+        "9월 말 자산은 59억 달러, 예금은 54억 달러였으며 예금보험기금 부담은 18억3천만 달러로 추산됐습니다."
+      ],
+      "url": "https://www.washingtonpost.com/business/2026/11/29/regulators-close-united-fidelity-bank-largest-us-bank-failure-since-2024/",
+      "publishedAt": "2026-11-29T15:00:00Z",
+      "access": "free",
+      "verification": "partial",
+      "id": "washpost:https://www.washingtonpost.com/business/2026/11/29/regulators-close-united-fidelity-bank-largest-us-bank-failure-since-2024/",
+      "collectedAt": "2026-11-29T20:50:27Z"
+    },
+    {
+      "source": "washpost",
+      "titleOriginal": "GOP House member criticizes Trump intervention for Huang’s Nvidia reinstatement",
+      "titleKo": "공화당 의원, 트럼프의 엔비디아 황 CEO 복귀 개입 비판",
+      "summaryKo": [
+        "공화당 하원의원 마이클 매콜은 트럼프 대통령이 엔비디아 이사회에 젠슨 황의 복귀를 권한 것은 부적절했다고 비판했습니다.",
+        "매콜은 대통령의 판단에 주가와 AI 산업의 경제적 중요성이 작용했을 수 있다고 봤습니다."
+      ],
+      "url": "https://www.washingtonpost.com/politics/2026/11/29/gop-house-member-criticizes-trump-intervention-huangs-nvidia-reinstatement/",
+      "publishedAt": "2026-11-29T17:30:00Z",
+      "access": "unknown",
+      "verification": "partial",
+      "id": "washpost:https://www.washingtonpost.com/politics/2026/11/29/gop-house-member-criticizes-trump-intervention-huangs-nvidia-reinstatement/",
+      "collectedAt": "2026-11-29T20:50:27Z"
+    },
+    {
+      "source": "washpost",
+      "titleOriginal": "U.S. should tighten access to AI chips if they’re in ‘bad hands,’ Trump adviser says",
+      "titleKo": "트럼프 경제고문, AI 칩이 ‘잘못된 손’에 넘어가면 접근 통제 강화 주장",
+      "summaryKo": [
+        "백악관 경제고문 케빈 해싯은 첨단 AI 칩이 ‘나쁜 손’에 들어가면 접근 통제를 강화해야 한다고 말했습니다.",
+        "법무부와 상무부는 수출통제 위반 가능성을 조사 중이라고 보도했습니다."
+      ],
+      "url": "https://www.washingtonpost.com/politics/2026/11/29/us-should-tighten-access-ai-chips-if-theyre-bad-hands-trump-adviser-says/",
+      "publishedAt": "2026-11-29T18:30:00Z",
+      "access": "unknown",
+      "verification": "partial",
+      "id": "washpost:https://www.washingtonpost.com/politics/2026/11/29/us-should-tighten-access-ai-chips-if-theyre-bad-hands-trump-adviser-says/",
+      "collectedAt": "2026-11-29T20:50:27Z"
+    },
+    {
+      "source": "wsj",
+      "titleOriginal": "Gold, Bonds, Toothpaste—Everything Is an AI Trade Now",
+      "titleKo": "금·채권까지 번진 AI 투자 열풍…모든 자산이 AI 거래로",
+      "summaryKo": [
+        "AI 투자 열기가 금과 채권 등 다양한 자산의 가격에도 영향을 주며, AI 관련 거래가 시장 전반의 판단 기준이 되고 있다고 보도했습니다.",
+        "자산 간 동조화가 커지면 분산투자 효과가 약해지고 시장의 위험이 다른 자산군으로 번질 수 있다는 우려도 제기됐습니다."
+      ],
+      "url": "https://www.wsj.com/finance/stocks/gold-bonds-toothpasteeverything-is-an-ai-trade-now-922527d6",
+      "publishedAt": "2026-11-29T10:30:00Z",
+      "access": "unknown",
+      "verification": "partial",
+      "id": "wsj:https://www.wsj.com/finance/stocks/gold-bonds-toothpasteeverything-is-an-ai-trade-now-922527d6",
+      "collectedAt": "2026-11-29T20:50:27Z"
+    },
+    {
+      "source": "ft",
+      "titleOriginal": "Nvidia's governance back in spotlight as Jensen Huang heads to Washington",
+      "titleKo": "젠슨 황 워싱턴행에 엔비디아 지배구조 다시 주목",
+      "summaryKo": [
+        "젠슨 황과 엔비디아 법무책임자가 잠재적 안보 위반 의혹에 관한 질의에 답하기 위해 워싱턴을 방문한다고 FT가 보도했습니다.",
+        "엔비디아의 지배구조와 대중국 AI 칩 수출 문제를 둘러싼 추가 조사 가능성도 제기됐습니다."
+      ],
+      "url": "https://www.ft.com/content/9d6d2dd9-6511-484e-bb15-528d65330d20",
+      "publishedAt": "2026-11-29T18:15:03Z",
+      "access": "paywall",
+      "verification": "partial",
+      "id": "ft:https://www.ft.com/content/9d6d2dd9-6511-484e-bb15-528d65330d20",
+      "collectedAt": "2026-11-29T20:50:27Z"
+    },
+    {
+      "source": "latimes",
+      "titleOriginal": "Ballot measure spending tops $1 billion in California November election",
+      "titleKo": "캘리포니아 11월 주민발의안 선거 지출 10억 달러 넘어",
+      "summaryKo": [
+        "캘리포니아 11월 선거의 주민발의안 관련 지출이 10억 달러를 넘었다고 보도했습니다.",
+        "제안된 억만장자 자산세와 이에 맞선 캠페인에 5억 달러 이상이 투입됐습니다."
+      ],
+      "url": "https://www.latimes.com/california/story/2026-11-29/ballot-measure-spending-tops-1-billion-california-november-election",
+      "publishedAt": "2026-11-29T11:00:00Z",
+      "access": "free",
+      "verification": "partial",
+      "id": "latimes:https://www.latimes.com/california/story/2026-11-29/ballot-measure-spending-tops-1-billion-california-november-election",
+      "collectedAt": "2026-11-29T20:50:27Z"
+    }
+  ]
+}
