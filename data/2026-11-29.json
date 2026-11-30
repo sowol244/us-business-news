@@ -107,6 +107,21 @@
       "verification": "partial",
       "id": "latimes:https://www.latimes.com/california/story/2026-11-29/ballot-measure-spending-tops-1-billion-california-november-election",
       "collectedAt": "2026-11-29T20:50:27Z"
+    },
+    {
+      "source": "washpost",
+      "titleOriginal": "Asian markets advance following last week's rally on Wall Street",
+      "titleKo": "월가 반등 뒤 아시아 증시 상승…미국 선물도 오름세",
+      "summaryKo": [
+        "아시아 주요 증시가 기술주 매수에 힘입어 상승했고 미국 주가지수 선물도 올랐다고 AP 보도를 인용해 전했습니다.",
+        "이번 주 미국 고용·산업·소비자 심리 지표가 경제 흐름을 가늠할 변수라고 보도했습니다."
+      ],
+      "url": "https://www.washingtonpost.com/business/2026/11/29/stocks-markets-oil/97e210b2-ec74-11f1-9a60-dca748881cec_story.html",
+      "publishedAt": "2026-11-30T04:14:00Z",
+      "access": "free",
+      "verification": "full",
+      "id": "washpost:https://www.washingtonpost.com/business/2026/11/29/stocks-markets-oil/97e210b2-ec74-11f1-9a60-dca748881cec_story.html",
+      "collectedAt": "2026-11-30T20:51:49Z"
     }
   ]
 }

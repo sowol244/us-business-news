@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 1,
+  "kind": "news",
+  "date": "2026-11-30",
+  "articles": [
+    {
+      "source": "wsj",
+      "titleOriginal": "What Happens to U.S. Economy if AI Boom Goes Bust?",
+      "titleKo": "AI 호황 꺼지면 미국 경제도 타격…투자 위축 파급 우려",
+      "summaryKo": [
+        "AI 시장이 급락 대신 완만히 식더라도 투자 감소가 미국 경제 성장에 큰 부담이 될 수 있다고 WSJ는 전했습니다.",
+        "경제 충격의 크기는 경제학자와 기업·금융계 인사들 사이에서도 논쟁 중이라고 보도했습니다."
+      ],
+      "url": "https://www.wsj.com/finance/investing/what-happens-to-u-s-economy-if-ai-boom-goes-bust-bbf29973",
+      "publishedAt": "2026-11-30T11:28:00Z",
+      "access": "unknown",
+      "verification": "partial",
+      "id": "wsj:https://www.wsj.com/finance/investing/what-happens-to-u-s-economy-if-ai-boom-goes-bust-bbf29973",
+      "collectedAt": "2026-11-30T20:51:49Z"
+    },
+    {
+      "source": "wsj",
+      "titleOriginal": "New Tariffs Test U.S.-China Trade Truce",
+      "titleKo": "새 관세안, 미·중 무역 휴전에 시험대",
+      "summaryKo": [
+        "미국은 중국 등의 산업 보조금과 과잉 생산을 문제 삼아 새 관세를 제안했고, 중국은 무역협상에 차질을 줄 수 있다며 반발했다고 WSJ가 전했습니다.",
+        "제안에는 중국산 수출품 대부분에 20% 관세를 부과하는 방안이 포함됐다고 보도했습니다."
+      ],
+      "url": "https://www.wsj.com/logistics-report/new-tariffs-test-u-s-china-trade-truce-a3680887",
+      "publishedAt": "2026-11-30T11:56:00Z",
+      "access": "unknown",
+      "verification": "partial",
+      "id": "wsj:https://www.wsj.com/logistics-report/new-tariffs-test-u-s-china-trade-truce-a3680887",
+      "collectedAt": "2026-11-30T20:51:49Z"
+    },
+    {
+      "source": "wsj",
+      "titleOriginal": "Treasury Yields Rise Ahead of Labor Data",
+      "titleKo": "고용지표 앞두고 미 국채금리 상승…연준 인상 기대",
+      "summaryKo": [
+        "WSJ 집계에 따르면 미 국채 10년물 금리는 4.943%, 2년물 금리는 4.742%로 각각 전 거래일보다 올랐습니다.",
+        "이번 주 고용지표 발표를 앞두고 투자자들은 연방준비제도의 추가 금리 인상 가능성을 주시하고 있습니다."
+      ],
+      "url": "https://www.wsj.com/finance/investing/jgb-yields-rise-as-japan-chip-stocks-gain-sharply-6bd5ee4a",
+      "publishedAt": "2026-11-30T14:17:00Z",
+      "access": "unknown",
+      "verification": "partial",
+      "id": "wsj:https://www.wsj.com/finance/investing/jgb-yields-rise-as-japan-chip-stocks-gain-sharply-6bd5ee4a",
+      "collectedAt": "2026-11-30T20:51:49Z"
+    },
+    {
+      "source": "reuters",
+      "titleOriginal": "Wall Street climbs; Alphabet and other AI stocks rebound",
+      "titleKo": "알파벳 등 AI주 반등에 월가 상승…금리 전망은 관심",
+      "summaryKo": [
+        "알파벳과 다른 AI 관련주의 상승으로 월가 증시가 오르며 최근 매도세 이후 S&P 500이 이틀 연속 상승했다고 Reuters가 보도했습니다.",
+        "투자자들은 이번 주 고용보고서와 다음 주 연방준비제도의 금리 결정을 주시하고 있습니다."
+      ],
+      "url": "https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/",
+      "publishedAt": "2026-11-30T10:34:00Z",
+      "access": "free",
+      "verification": "full",
+      "id": "reuters:https://www.reuters.com/legal/government/wall-st-futures-rise-ai-trade-steadies-after-volatile-run-2026-11-30/",
+      "collectedAt": "2026-11-30T20:51:49Z"
+    },
+    {
+      "source": "washpost",
+      "titleOriginal": "He’s sounding the alarm about AI destroying the American Dream",
+      "titleKo": "AI가 미국인의 기회를 넓힐까…샤프턴, 흑인사회 AI 교육 확대",
+      "summaryKo": [
+        "알 샤프턴 목사는 AI의 기회와 일자리 위협을 함께 고려해 흑인사회 대상 AI 교육과 참여 확대를 추진하고 있습니다.",
+        "AI 도입이 경제적 기회를 넓힐지 불평등을 키울지는 여전히 불확실하다고 보도했습니다."
+      ],
+      "url": "https://www.washingtonpost.com/technology/2026/11/30/sounding-alarm-about-ai-destroying-american-dream/",
+      "publishedAt": "2026-11-30T10:00:00Z",
+      "access": "free",
+      "verification": "full",
+      "id": "washpost:https://www.washingtonpost.com/technology/2026/11/30/sounding-alarm-about-ai-destroying-american-dream/",
+      "collectedAt": "2026-11-30T20:51:49Z"
+    },
+    {
+      "source": "latimes",
+      "titleOriginal": "Geothermal has helped power California for 60 years. It will soon be even more important",
+      "titleKo": "지열발전, 캘리포니아 전력 확대의 새 축으로 부상",
+      "summaryKo": [
+        "새 시추기술이 지열발전을 캘리포니아의 화산 지대 밖으로 확대할 수 있고, 유타의 Fervo 발전소 전력이 이미 캘리포니아로 공급된다고 보도했습니다.",
+        "기사에서 인용한 추산은 2045년 지열의 캘리포니아 전력 비중이 현재 약 5%에서 최대 20%로 늘어날 가능성을 제시했습니다."
+      ],
+      "url": "https://www.latimes.com/environment/story/2026-11-30/geothermal-has-helped-power-california-for-60-years-new-tech-could-make-it-more-important",
+      "publishedAt": "2026-11-30T11:00:00Z",
+      "access": "free",
+      "verification": "full",
+      "id": "latimes:https://www.latimes.com/environment/story/2026-11-30/geothermal-has-helped-power-california-for-60-years-new-tech-could-make-it-more-important",
+      "collectedAt": "2026-11-30T20:51:49Z"
+    },
+    {
+      "source": "ft",
+      "titleOriginal": "Markets threaten to force hand of policymakers and companies",
+      "titleKo": "시장이 압박하기 전에 정책당국·기업이 대응해야…2027년 위험 경고",
+      "summaryKo": [
+        "올해 시장 변동성은 높은 물가와 AI 투자 집중, 금리·관세 부담이 성장과 기업 실적에 미칠 위험을 드러냈다고 FT 기고문은 분석했습니다.",
+        "금융 또는 기술발 AI 충격이 시장과 투자를 타격하면 경기침체 위험이 커질 수 있다고 경고했습니다."
+      ],
+      "url": "https://www.ft.com/content/52b0e15e-e3ea-4dec-af53-b3cc84230340",
+      "publishedAt": "2026-11-30T08:30:03Z",
+      "access": "paywall",
+      "verification": "partial",
+      "id": "ft:https://www.ft.com/content/52b0e15e-e3ea-4dec-af53-b3cc84230340",
+      "collectedAt": "2026-11-30T20:51:49Z"
+    },
+    {
+      "source": "ft",
+      "titleOriginal": "Nvidia's Jensen Huang heads to Washington facing tough questions",
+      "titleKo": "젠슨 황, AI 칩 중국 유입 의혹으로 의회 집중 질의 직면",
+      "summaryKo": [
+        "엔비디아 CEO 젠슨 황은 첨단 AI 칩의 중국 유입 의혹과 회사의 수출통제 관리 문제를 놓고 의회 질의를 받을 예정이라고 FT가 보도했습니다.",
+        "이 사안이 국가안보와 기업 영향력 논쟁을 키우고 엔비디아 주가에도 부담을 줄 수 있다고 전했습니다."
+      ],
+      "url": "https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47",
+      "publishedAt": "2026-11-30T11:00:04Z",
+      "access": "paywall",
+      "verification": "partial",
+      "id": "ft:https://www.ft.com/content/ceb9b791-b771-44d5-9b79-39f11c67af47",
+      "collectedAt": "2026-11-30T20:51:49Z"
+    },
+    {
+      "source": "marketwatch",
+      "titleOriginal": "Bond traders are betting on more Fed rate hikes beyond December",
+      "titleKo": "채권시장, 12월 이후 추가 금리 인상 가능성 반영",
+      "summaryKo": [
+        "기술주 반등과 시장 변동성 완화 속에 채권 투자자들이 연준의 추가 금리 인상 가능성을 다시 반영했다고 보도했습니다.",
+        "이번 주 고용보고서와 12월 연준 결정이 금리 전망의 주요 변수라고 전했습니다."
+      ],
+      "url": "https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e",
+      "publishedAt": "2026-11-30T20:03:00Z",
+      "access": "unknown",
+      "verification": "partial",
+      "id": "marketwatch:https://www.marketwatch.com/story/bond-traders-are-betting-on-more-fed-rate-hikes-beyond-december-06a06c4e",
+      "collectedAt": "2026-11-30T20:51:49Z"
+    }
+  ]
+}
