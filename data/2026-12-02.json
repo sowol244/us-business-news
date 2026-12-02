@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 1,
+  "kind": "news",
+  "date": "2026-12-02",
+  "articles": [
+    {
+      "source": "ft",
+      "titleOriginal": "How tight are US financial conditions, actually?",
+      "titleKo": "미국 금융 여건, 실제로 얼마나 긴축적인가?",
+      "summaryKo": [
+        "FT는 미국 금융 여건이 실제로 긴축적인지 살펴보며, 시장이 연준 대신 차입비용을 높이는 역할을 할 수 있다는 관점을 다뤘습니다.",
+        "AI 인프라 투자를 위해 기술기업이 회사채 발행을 늘리는 점도 주요 변수로 짚었습니다."
+      ],
+      "url": "https://www.ft.com/content/d28da894-1561-4570-b8b3-e180f53096d4",
+      "publishedAt": "2026-12-02T06:30:01Z",
+      "access": "paywall",
+      "verification": "partial",
+      "id": "ft:https://www.ft.com/content/d28da894-1561-4570-b8b3-e180f53096d4",
+      "collectedAt": "2026-12-02T20:58:23Z"
+    },
+    {
+      "source": "washpost",
+      "titleOriginal": "Americans are jumping to the wrong conclusion about the stock market",
+      "titleKo": "미국인은 주식시장을 잘못 이해하고 있다",
+      "summaryKo": [
+        "기고자는 AI 주도 변동성 때문에 주식투자를 도박처럼 보는 시각이 커졌지만, 미국 가계 다수가 연금 등을 통해 시장에 참여하고 있다고 주장했습니다."
+      ],
+      "url": "https://www.washingtonpost.com/opinions/2026/12/02/stock-market-is-piggy-bank-not-casino/",
+      "publishedAt": "2026-12-02T11:00:00Z",
+      "access": "unknown",
+      "verification": "partial",
+      "id": "washpost:https://www.washingtonpost.com/opinions/2026/12/02/stock-market-is-piggy-bank-not-casino/",
+      "collectedAt": "2026-12-02T20:58:23Z"
+    },
+    {
+      "source": "latimes",
+      "titleOriginal": "For Nvidia, accountability may come in California",
+      "titleKo": "엔비디아 책임 추궁, 캘리포니아가 나설 수 있다",
+      "summaryKo": [
+        "캘리포니아 법무장관이 엔비디아에 민사 소환장을 보낸 가운데, 기고자는 주 당국의 조사가 첨단 칩의 중국 유출 의혹을 규명할 수 있다고 분석했습니다.",
+        "기사에는 연방 대응과 별개로 캘리포니아가 조사 권한을 행사한다는 법무장관의 설명이 담겼습니다."
+      ],
+      "url": "https://www.latimes.com/california/newsletter/2026-12-02/chabria-column-jensen-huang-nvidia-california-lawsuit",
+      "publishedAt": "2026-12-02T11:00:00Z",
+      "access": "free",
+      "verification": "full",
+      "id": "latimes:https://www.latimes.com/california/newsletter/2026-12-02/chabria-column-jensen-huang-nvidia-california-lawsuit",
+      "collectedAt": "2026-12-02T20:58:23Z"
+    },
+    {
+      "source": "reuters",
+      "titleOriginal": "Fed to raise interest rates this month and again early next year",
+      "titleKo": "로이터 설문 경제학자 다수, 연준 이달·내년 초 추가 인상 전망",
+      "summaryKo": [
+        "로이터 설문에 응답한 경제학자 다수는 연준이 12월 금리 인상에 이어 내년 1분기에도 추가 인상할 것으로 내다봤습니다.",
+        "성장세와 물가 압력이 전망 변화의 배경으로 제시됐습니다."
+      ],
+      "url": "https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/",
+      "publishedAt": "2026-12-02T12:23:05Z",
+      "access": "free",
+      "verification": "full",
+      "id": "reuters:https://www.reuters.com/business/fed-raise-interest-rates-this-month-again-early-next-year-2026-12-02/",
+      "collectedAt": "2026-12-02T20:58:23Z"
+    },
+    {
+      "source": "reuters",
+      "titleOriginal": "Vistra, Diamondback form JV to build $2.3 billion Texas power project for AI data center",
+      "titleKo": "비스타·다이아몬드백, AI 데이터센터용 텍사스 전력사업 합작",
+      "summaryKo": [
+        "비스타, 다이아몬드백 에너지, 헬릭스가 텍사스 서부 AI 데이터센터 전력사업을 위한 합작사를 세웠습니다.",
+        "첫 단계에 천연가스 발전과 배터리 저장설비를 구축하는 데 약 23억 달러를 투자할 계획입니다."
+      ],
+      "url": "https://www.reuters.com/legal/litigation/vistra-diamondback-form-jv-build-23-billion-texas-power-project-ai-data-center-2026-12-02/",
+      "publishedAt": "2026-12-02T12:40:49Z",
+      "access": "free",
+      "verification": "full",
+      "id": "reuters:https://www.reuters.com/legal/litigation/vistra-diamondback-form-jv-build-23-billion-texas-power-project-ai-data-center-2026-12-02/",
+      "collectedAt": "2026-12-02T20:58:23Z"
+    },
+    {
+      "source": "marketwatch",
+      "titleOriginal": "ADP says businesses created mild 76,000 new jobs in November. Low-hire, low fire labor market isn’t going away.",
+      "titleKo": "ADP 집계서 11월 일자리 7만6천 개 증가…저채용 흐름 지속",
+      "summaryKo": [
+        "미국 민간 부문은 11월 일자리 7만6천 개를 늘려 시장 전망에 대체로 부합했습니다.",
+        "기업은 고용을 늘렸지만 채용 속도는 여전히 완만하다고 분석했습니다."
+      ],
+      "url": "https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210",
+      "publishedAt": "2026-12-02T13:27:00Z",
+      "access": "unknown",
+      "verification": "partial",
+      "id": "marketwatch:https://www.marketwatch.com/story/adp-says-businesses-created-mild-76-000-new-jobs-in-october-77cd5210",
+      "collectedAt": "2026-12-02T20:58:23Z"
+    },
+    {
+      "source": "reuters",
+      "titleOriginal": "Citigroup adds January Fed hike after run of hawkish data",
+      "titleKo": "씨티, 매파적 지표에 1월 금리 인상 전망 추가",
+      "summaryKo": [
+        "씨티그룹은 강한 경제지표와 안정된 주식시장을 이유로 12월에 이어 내년 1월에도 연준이 25bp 인상할 것으로 전망을 바꿨습니다."
+      ],
+      "url": "https://www.reuters.com/business/citigroup-adds-january-fed-hike-after-run-hawkish-data-2026-12-02/",
+      "publishedAt": "2026-12-02T13:39:22Z",
+      "access": "free",
+      "verification": "full",
+      "id": "reuters:https://www.reuters.com/business/citigroup-adds-january-fed-hike-after-run-hawkish-data-2026-12-02/",
+      "collectedAt": "2026-12-02T20:58:23Z"
+    },
+    {
+      "source": "reuters",
+      "titleOriginal": "Business Insider to cut around 25% of staff as AI upends web traffic",
+      "titleKo": "비즈니스 인사이더, AI로 인한 유입 변화에 인력 약 25% 감축",
+      "summaryKo": [
+        "악셀 슈프링어 소유의 비즈니스 인사이더는 AI가 웹 유입을 바꾸는 가운데 인력의 약 25%를 감축할 계획이라고 밝혔습니다.",
+        "회사는 전문 주제와 기자 중심으로 사업 모델을 재편할 예정입니다."
+      ],
+      "url": "https://www.reuters.com/business/world-at-work/business-insider-cut-25-staff-ai-reshapes-web-traffic-2026-12-02/",
+      "publishedAt": "2026-12-02T13:54:26Z",
+      "access": "free",
+      "verification": "full",
+      "id": "reuters:https://www.reuters.com/business/world-at-work/business-insider-cut-25-staff-ai-reshapes-web-traffic-2026-12-02/",
+      "collectedAt": "2026-12-02T20:58:23Z"
+    },
+    {
+      "source": "wsj",
+      "titleOriginal": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects",
+      "titleKo": "증시 강세·금리 인상 전망에 미·유럽 국채금리 상승",
+      "summaryKo": [
+        "주식시장 상승과 연준·유럽중앙은행의 금리 인상 전망 속에 미국과 유로존 국채 매도세가 이어져 수익률이 올랐습니다.",
+        "미국 10년물 금리는 2주 만의 높은 수준 부근에 머물렀다고 WSJ가 전했습니다."
+      ],
+      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-equity-optimism-fed-rate-hike-outlook-37c8f46b",
+      "publishedAt": "2026-12-02T15:51:00Z",
+      "access": "unknown",
+      "verification": "partial",
+      "id": "wsj:https://www.wsj.com/finance/investing/u-s-treasury-yields-rise-amid-equity-optimism-fed-rate-hike-outlook-37c8f46b",
+      "collectedAt": "2026-12-02T20:58:23Z"
+    },
+    {
+      "source": "wsj",
+      "titleOriginal": "What’s Moving Markets Today?",
+      "titleKo": "오늘 시장을 움직이는 요인은?",
+      "summaryKo": [
+        "기술주 약세로 나스닥이 밀리는 가운데 S&P 500은 보합권에서 등락하고 다우는 7거래일 연속 상승을 노리고 있다고 전했습니다."
+      ],
+      "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026/card/what-s-moving-markets-today--T9bQniqqxJgyaM0vwAwU",
+      "publishedAt": "2026-12-02T17:07:25Z",
+      "access": "unknown",
+      "verification": "partial",
+      "id": "wsj:https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026/card/what-s-moving-markets-today--T9bQniqqxJgyaM0vwAwU",
+      "collectedAt": "2026-12-02T20:58:23Z"
+    }
+  ]
+}

@@ -131,6 +131,95 @@
       "verification": "partial",
       "id": "ft:https://www.ft.com/content/2f6f5cea-7c08-493d-8760-a67393257974",
       "collectedAt": "2026-12-01T22:57:12Z"
+    },
+    {
+      "source": "reuters",
+      "titleOriginal": "US DOJ sends subpoenas to Nvidia for help in chip smuggling probes, source says",
+      "titleKo": "미 법무부, 칩 밀수 조사 관련 엔비디아에 자료 제출 소환장",
+      "summaryKo": [
+        "미 당국은 중국으로의 첨단 칩 밀수 의혹을 조사하면서 엔비디아에 소환장을 보냈다고 Reuters가 전했습니다.",
+        "엔비디아는 수사 대상이 아니라 조사에 협조하는 참고인이라고 밝혔습니다."
+      ],
+      "url": "https://www.reuters.com/business/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-bloomberg-news-reports-2026-12-02/",
+      "publishedAt": "2026-12-02T02:41:12Z",
+      "access": "free",
+      "verification": "full",
+      "id": "reuters:https://www.reuters.com/business/us-doj-sends-subpoenas-nvidia-help-chip-smuggling-probes-bloomberg-news-reports-2026-12-02/",
+      "collectedAt": "2026-12-02T20:58:23Z"
+    },
+    {
+      "source": "reuters",
+      "titleOriginal": "Selling AI chips did not constrain Google in AI race, infrastructure chief says",
+      "titleKo": "구글 AI 인프라 책임자, 외부에 칩 팔아도 경쟁력 안 약화",
+      "summaryKo": [
+        "구글의 AI 인프라 책임자는 TPU를 외부 고객에게 판매해 온 것이 AI 경쟁에서 뒤처지는 원인은 아니라고 말했습니다.",
+        "그는 데이터센터와 전력 확보를 위한 구축 시간을 줄이는 데 주력한다고 설명했습니다."
+      ],
+      "url": "https://www.reuters.com/business/selling-ai-chips-did-not-constrain-google-ai-race-infrastructure-chief-says-2026-12-02/",
+      "publishedAt": "2026-12-02T00:46:00Z",
+      "access": "free",
+      "verification": "full",
+      "id": "reuters:https://www.reuters.com/business/selling-ai-chips-did-not-constrain-google-ai-race-infrastructure-chief-says-2026-12-02/",
+      "collectedAt": "2026-12-02T20:58:23Z"
+    },
+    {
+      "source": "ap",
+      "titleOriginal": "Nvidia's Huang stands by his position that chip sales to China help the US",
+      "titleKo": "황 CEO, 중국에 칩을 판매하는 게 미국에 이롭다는 입장 고수",
+      "summaryKo": [
+        "황 CEO는 국가안보상 경계는 필요하지만 미국 기업이 중국 시장에서 경쟁해야 한다고 주장했습니다.",
+        "미 의회와 업계에서는 첨단 AI 칩 수출이 중국 경쟁력과 미국 안보에 미칠 영향을 두고 이견이 이어지고 있습니다."
+      ],
+      "url": "https://apnews.com/article/jensen-huang-nvidia-chips-congress-china-7669cddb52e33b19cbfdd82d795539e6",
+      "publishedAt": "2026-12-02T01:16:28Z",
+      "access": "free",
+      "verification": "full",
+      "id": "ap:https://apnews.com/article/jensen-huang-nvidia-chips-congress-china-7669cddb52e33b19cbfdd82d795539e6",
+      "collectedAt": "2026-12-02T20:58:23Z"
+    },
+    {
+      "source": "marketwatch",
+      "titleOriginal": "Job openings hit 2½-year high. Is hiring also on the upswing?",
+      "titleKo": "구인 건수 2년 반 만에 최고…채용도 살아나나",
+      "summaryKo": [
+        "미국의 10월 구인 건수가 770만 건으로 2년 반 만에 가장 많았지만, 기업 채용은 여전히 더딘 흐름이라고 보도했습니다."
+      ],
+      "url": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d",
+      "publishedAt": "2026-12-01T15:45:00Z",
+      "access": "unknown",
+      "verification": "partial",
+      "id": "marketwatch:https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d",
+      "collectedAt": "2026-12-02T20:58:23Z"
+    },
+    {
+      "source": "latimes",
+      "titleOriginal": "Anthropic’s AI finds flaws in future-proof encryption",
+      "titleKo": "앤스로픽 AI, 미래형 암호화 방식의 결함 찾아",
+      "summaryKo": [
+        "앤스로픽은 자사 AI가 양자컴퓨터 시대에 대비해 개발된 일부 암호 표준의 이론적 결함을 찾았다고 밝혔습니다.",
+        "회사는 확인된 취약점이 현재 컴퓨터 시스템에 임박한 위협은 아니라고 설명했습니다."
+      ],
+      "url": "https://www.latimes.com/business/story/2026-12-01/anthropics-ai-finds-flaws-in-future-proof-encryption",
+      "publishedAt": "2026-12-01T18:59:00Z",
+      "access": "free",
+      "verification": "full",
+      "id": "latimes:https://www.latimes.com/business/story/2026-12-01/anthropics-ai-finds-flaws-in-future-proof-encryption",
+      "collectedAt": "2026-12-02T20:58:23Z"
+    },
+    {
+      "source": "latimes",
+      "titleOriginal": "As storm pounds L.A., businesses scramble to adapt",
+      "titleKo": "폭풍 덮친 LA…사업체들 운영 조정하며 대응",
+      "summaryKo": [
+        "남부 캘리포니아 폭풍에 배달로봇과 로보택시 운행이 중단되고 일부 매장이 문을 닫았습니다.",
+        "LA와 롱비치 항만은 폭풍 속에서도 화물 작업을 이어갔다고 보도했습니다."
+      ],
+      "url": "https://www.latimes.com/business/story/2026-12-01/storm-pounds-los-angeles-businesses-scramble-to-adapt",
+      "publishedAt": "2026-12-01T22:23:00Z",
+      "access": "free",
+      "verification": "full",
+      "id": "latimes:https://www.latimes.com/business/story/2026-12-01/storm-pounds-los-angeles-businesses-scramble-to-adapt",
+      "collectedAt": "2026-12-02T20:58:23Z"
     }
   ]
 }
