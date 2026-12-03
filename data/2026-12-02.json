@@ -149,6 +149,81 @@
       "verification": "partial",
       "id": "wsj:https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-02-2026/card/what-s-moving-markets-today--T9bQniqqxJgyaM0vwAwU",
       "collectedAt": "2026-12-02T20:58:23Z"
+    },
+    {
+      "source": "latimes",
+      "titleOriginal": "AI data center noise is keeping neighbors awake — and driving lawsuits",
+      "titleKo": "AI 데이터센터 소음에 잠 못 드는 주민들…소송 확산",
+      "summaryKo": [
+        "xAI의 미시시피 데이터센터 인근 주민들이 발전시설 소음과 먼지, 생활·재산 피해를 주장하며 회사 등을 상대로 소송을 제기했습니다.",
+        "데이터센터 확대에 따른 지역 민원과 소송이 사업 비용과 운영 위험을 키울 수 있다고 보도했습니다."
+      ],
+      "url": "https://www.latimes.com/business/story/2026-12-02/ai-data-center-noise-is-keeping-neighbors-awake-driving-lawsuits",
+      "publishedAt": "2026-12-02T18:28:00Z",
+      "access": "free",
+      "verification": "full",
+      "id": "latimes:https://www.latimes.com/business/story/2026-12-02/ai-data-center-noise-is-keeping-neighbors-awake-driving-lawsuits",
+      "collectedAt": "2026-12-03T20:45:52Z"
+    },
+    {
+      "source": "latimes",
+      "titleOriginal": "Faster energy permits promise lower costs, but labor and equipment shortages remain",
+      "titleKo": "에너지 인허가 단축, 비용 절감 기대…인력·장비 부족은 걸림돌",
+      "summaryKo": [
+        "미 의회가 에너지 사업의 연방 인허가를 앞당기는 법안을 통과시켜 송전망과 재생에너지 사업의 지연을 줄이려 합니다.",
+        "다만 인력·장비 부족과 지역 반대, 정책 집행의 불확실성 때문에 공급 확대 효과가 나타나기까지 시간이 걸릴 수 있다고 보도했습니다."
+      ],
+      "url": "https://www.latimes.com/business/story/2026-12-02/faster-energy-permits-promise-lower-costs-but-labor-equipment-shortages-remain",
+      "publishedAt": "2026-12-02T18:24:00Z",
+      "access": "free",
+      "verification": "full",
+      "id": "latimes:https://www.latimes.com/business/story/2026-12-02/faster-energy-permits-promise-lower-costs-but-labor-equipment-shortages-remain",
+      "collectedAt": "2026-12-03T20:45:52Z"
+    },
+    {
+      "source": "reuters",
+      "titleOriginal": "Snowflake lifts annual product revenue forecast, deepens Microsoft partnership",
+      "titleKo": "스노우플레이크, 연간 제품 매출 전망 상향…마이크로소프트 협력 확대",
+      "summaryKo": [
+        "스노우플레이크는 연간 제품 매출 전망을 높이고 마이크로소프트 애저와의 5년 협력을 확대한다고 발표했습니다.",
+        "회사는 3분기 매출이 전년 대비 43% 늘었고 AI 데이터 플랫폼 수요가 성장 배경이라고 밝혔습니다."
+      ],
+      "url": "https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/",
+      "publishedAt": "2026-12-02T21:21:36Z",
+      "access": "free",
+      "verification": "full",
+      "id": "reuters:https://www.reuters.com/technology/snowflake-expands-microsoft-azure-deal-names-new-cfo-2026-12-02/",
+      "collectedAt": "2026-12-03T20:45:52Z"
+    },
+    {
+      "source": "ap",
+      "titleOriginal": "How major US stock indexes fared Wednesday 12/2/2026",
+      "titleKo": "12월 2일 미국 주요 주가지수 마감 상황",
+      "summaryKo": [
+        "미국 증시는 다우가 0.6% 올랐지만 S&P 500은 거의 보합, 나스닥은 0.4% 하락했습니다.",
+        "엔비디아 약세와 유가 상승에 따른 국채 수익률 상승이 시장을 눌렀다고 AP가 전했습니다."
+      ],
+      "url": "https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e",
+      "publishedAt": "2026-12-02T21:25:54Z",
+      "access": "free",
+      "verification": "full",
+      "id": "ap:https://apnews.com/article/wall-street-stocks-dow-nasdaq-c1173ba9d2de1ad739902e9b68c62b5e",
+      "collectedAt": "2026-12-03T20:45:52Z"
+    },
+    {
+      "source": "wsj",
+      "titleOriginal": "U.S. Stocks Mixed as AI Rebound Stalls",
+      "titleKo": "AI 투자주 반등 주춤…미국 증시 혼조",
+      "summaryKo": [
+        "인공지능 관련 투자주의 반등이 멈추며 미국 증시는 혼조세로 마감했습니다.",
+        "금리 인상 전망과 AI 투자 관련 회사채 약세가 시장의 우려 요인으로 꼽혔습니다."
+      ],
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-ai-rebound-stalls-cb21804f",
+      "publishedAt": "2026-12-02T21:45:00Z",
+      "access": "unknown",
+      "verification": "partial",
+      "id": "wsj:https://www.wsj.com/finance/stocks/u-s-stocks-mixed-as-ai-rebound-stalls-cb21804f",
+      "collectedAt": "2026-12-03T20:45:52Z"
     }
   ]
 }
