@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "kind": "news",
+  "date": "2026-12-04",
+  "articles": [
+    {
+      "source": "wsj",
+      "titleOriginal": "PE Daily: Apollo, CPP Investments to Buy Capital Power for $9.8 Billion",
+      "titleKo": "아폴로·CPP인베스트먼트, 캐피털파워 98억 달러 인수",
+      "summaryKo": [
+        "아폴로 글로벌 매니지먼트와 캐나다 CPP인베스트먼트가 전력회사 캐피털파워를 인수하기로 했다고 WSJ가 보도했습니다.",
+        "뉴스레터는 베인캐털의 해링턴 프로세스 솔루션 20억5천만 달러 매각 소식도 함께 전했습니다."
+      ],
+      "url": "https://www.wsj.com/pro/private-equity/pe-daily-apollo-cpp-investments-to-buy-capital-power-for-9-8-billion-264fce34",
+      "publishedAt": "2026-12-04T12:43:00Z",
+      "access": "unknown",
+      "verification": "partial",
+      "id": "wsj:https://www.wsj.com/pro/private-equity/pe-daily-apollo-cpp-investments-to-buy-capital-power-for-9-8-billion-264fce34",
+      "collectedAt": "2026-12-05T00:11:01Z"
+    },
+    {
+      "source": "ft",
+      "titleOriginal": "US economy unexpectedly loses 6,000 jobs in November",
+      "titleKo": "미국, 11월 일자리 6천 개 감소…고용시장 우려",
+      "summaryKo": [
+        "미국 경제는 11월에 예상과 달리 일자리 6천 개를 잃었고 실업률은 4.0%로 낮아졌다고 FT가 보도했습니다.",
+        "이 수치는 시장이 예상한 9만 개 증가에 못 미쳐 연준의 금리 결정에 부담을 더했습니다."
+      ],
+      "url": "https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba",
+      "publishedAt": "2026-12-04T13:31:29Z",
+      "access": "paywall",
+      "verification": "partial",
+      "id": "ft:https://www.ft.com/content/6d88cf08-9b7b-419e-b8f9-dab49c6552ba",
+      "collectedAt": "2026-12-05T00:11:01Z"
+    },
+    {
+      "source": "wsj",
+      "titleOriginal": "Job Market Stalled in November, With U.S. Losing 6,000 Jobs",
+      "titleKo": "미국 11월 일자리 6천 개 감소…실업률은 4%로 하락",
+      "summaryKo": [
+        "미국은 11월 일자리가 6천 개 줄었지만 실업률은 4%로 내려갔습니다.",
+        "WSJ는 고령화와 이민 제한으로 노동시장 균형에 필요한 일자리 증가 폭이 과거보다 낮아졌다고 분석했습니다."
+      ],
+      "url": "https://www.wsj.com/economy/jobs/november-jobs-report-unemployment-e76d4d63",
+      "publishedAt": "2026-12-04T17:09:00Z",
+      "access": "unknown",
+      "verification": "partial",
+      "id": "wsj:https://www.wsj.com/economy/jobs/november-jobs-report-unemployment-e76d4d63",
+      "collectedAt": "2026-12-05T00:11:01Z"
+    },
+    {
+      "source": "latimes",
+      "titleOriginal": "Consumers feel better about the economy, but high prices still weigh on them",
+      "titleKo": "소비자 경기 기대 개선…높은 물가는 여전히 부담",
+      "summaryKo": [
+        "미시간대 12월 잠정 소비자심리지수는 55.7로 11월 51.5에서 상승해 10개월 만의 최고치를 기록했습니다.",
+        "소비자들은 물가 부담을 계속 호소했고, 향후 1년 물가 상승 기대는 3.5%로 낮아졌다고 LA타임스가 전했습니다."
+      ],
+      "url": "https://www.latimes.com/business/story/2026-12-04/consumers-feel-better-about-economy-but-high-prices-still-weigh",
+      "publishedAt": "2026-12-04T18:35:00Z",
+      "access": "free",
+      "verification": "full",
+      "id": "latimes:https://www.latimes.com/business/story/2026-12-04/consumers-feel-better-about-economy-but-high-prices-still-weigh",
+      "collectedAt": "2026-12-05T00:11:01Z"
+    },
+    {
+      "source": "wsj",
+      "titleOriginal": "U.S. Treasury, European Bond Yields Extend Falls After Payrolls Miss",
+      "titleKo": "고용 부진 뒤 미 국채·유럽 채권 금리 추가 하락",
+      "summaryKo": [
+        "11월 고용이 예상과 달리 감소하자 미 국채와 유럽 국채 수익률이 더 하락했습니다.",
+        "미 2년물은 5.4bp 내린 4.802%, 10년물은 4.8bp 하락한 5.025%를 기록했다고 WSJ가 전했습니다."
+      ],
+      "url": "https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1",
+      "publishedAt": "2026-12-04T19:45:00Z",
+      "access": "unknown",
+      "verification": "partial",
+      "id": "wsj:https://www.wsj.com/finance/investing/u-s-treasury-yields-decline-as-stock-markets-remain-jittery-employment-data-awaited-67afecc1",
+      "collectedAt": "2026-12-05T00:11:01Z"
+    },
+    {
+      "source": "ap",
+      "titleOriginal": "How major US stock indexes fared Friday 12/4/2026",
+      "titleKo": "AI주 급락에 미국 주요 주가지수 주간 상승분 반납",
+      "summaryKo": [
+        "인공지능 관련주 하락으로 월스트리트의 주간 상승분이 사라졌습니다.",
+        "S&P 500은 1.5%, 다우는 0.8%, 나스닥은 2.4% 하락했고 고용 부진 뒤 국채 수익률도 낮아졌다고 AP가 보도했습니다."
+      ],
+      "url": "https://apnews.com/article/stocks-dow-nasdaq-wall-street-3bc4ddd96bd53fd0f3b81dafae86ad06",
+      "publishedAt": "2026-12-04T21:18:29Z",
+      "access": "free",
+      "verification": "full",
+      "id": "ap:https://apnews.com/article/stocks-dow-nasdaq-wall-street-3bc4ddd96bd53fd0f3b81dafae86ad06",
+      "collectedAt": "2026-12-05T00:11:01Z"
+    },
+    {
+      "source": "wsj",
+      "titleOriginal": "U.S. Stocks Slide as OpenAI Revenue, Nvidia Controversy Weigh",
+      "titleKo": "오픈AI 매출 우려·엔비디아 논란에 미국 증시 하락",
+      "summaryKo": [
+        "오픈AI의 매출 성장 우려와 엔비디아 젠슨 황 CEO의 의회 증언 여파가 겹치며 미국 주가가 큰 폭으로 내렸습니다.",
+        "나스닥은 2.37%, 다우는 0.77%, S&P 500은 1.47% 하락했고 AI 기업 수익성에 대한 우려가 확대됐다고 WSJ가 전했습니다."
+      ],
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6",
+      "publishedAt": "2026-12-04T21:52:00Z",
+      "access": "unknown",
+      "verification": "partial",
+      "id": "wsj:https://www.wsj.com/finance/stocks/u-s-stocks-slide-as-openai-revenue-nvidia-controversy-weigh-b16be6b6",
+      "collectedAt": "2026-12-05T00:11:01Z"
+    }
+  ]
+}

@@ -64,6 +64,21 @@
       "collectedAt": "2026-12-03T20:45:52Z"
     },
     {
+      "source": "bloomberg",
+      "titleOriginal": "S&P 500 Erases Losses as Huang’s ‘Hurricane’ Testimony Continues",
+      "titleKo": "황 CEO 증언 속 S&P 500 낙폭 만회",
+      "summaryKo": [
+        "황젠슨 엔비디아 CEO의 의회 증언이 끝난 뒤 나스닥100은 0.9% 올랐고 S&P 500은 보합권에 마감했습니다.",
+        "엔비디아는 0.8% 하락했고 필라델피아 반도체지수는 3.9% 상승했다고 블룸버그가 전했습니다."
+      ],
+      "url": "https://bloomberg.com/news/articles/2026-12-03/futures-slide-with-huang-testimony-ahead-mounting-crypto-fear",
+      "publishedAt": "2026-12-03T12:47:00Z",
+      "access": "unknown",
+      "verification": "partial",
+      "id": "bloomberg:https://bloomberg.com/news/articles/2026-12-03/futures-slide-with-huang-testimony-ahead-mounting-crypto-fear",
+      "collectedAt": "2026-12-05T00:11:01Z"
+    },
+    {
       "source": "wsj",
       "titleOriginal": "PE Daily: Cogenuity Raises $750 Million Fund to Back Complex Manufacturers",
       "titleKo": "코지뉴이티, 중견 제조기업 지원 펀드 7억5천만 달러 조성",
@@ -79,6 +94,21 @@
       "collectedAt": "2026-12-03T20:45:52Z"
     },
     {
+      "source": "latimes",
+      "titleOriginal": "Unemployment claims tumble to the lowest since 1969 as layoffs remain scarce",
+      "titleKo": "실업수당 신청, 1969년 이후 최저 수준으로 하락",
+      "summaryKo": [
+        "미국의 주간 실업수당 신청이 18만1천 건으로 줄어 1969년 5월 이후 가장 낮은 수준을 기록했습니다.",
+        "4주 평균은 19만4천 건이었으며, 기사에서는 추수감사절 계절 조정에 따른 변동 가능성도 언급했습니다."
+      ],
+      "url": "https://www.latimes.com/business/story/2026-12-03/unemployment-claims-tumble-to-lowest-since-1969-as-layoffs-remain-scarce",
+      "publishedAt": "2026-12-03T15:08:00Z",
+      "access": "free",
+      "verification": "full",
+      "id": "latimes:https://www.latimes.com/business/story/2026-12-03/unemployment-claims-tumble-to-lowest-since-1969-as-layoffs-remain-scarce",
+      "collectedAt": "2026-12-05T00:11:01Z"
+    },
+    {
       "source": "marketwatch",
       "titleOriginal": "Opinion: The internet has an encryption problem. These cybersecurity stocks could be the biggest winners.",
       "titleKo": "암호화 기술 전환이 사이버보안주에 기회가 될까",
@@ -92,6 +122,21 @@
       "verification": "partial",
       "id": "marketwatch:https://www.marketwatch.com/story/the-internet-has-an-encryption-problem-these-cybersecurity-stocks-could-be-the-biggest-winners-73731ea5",
       "collectedAt": "2026-12-03T20:45:52Z"
+    },
+    {
+      "source": "wsj",
+      "titleOriginal": "U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony",
+      "titleKo": "황 CEO 상원 증언 뒤 미국 증시 혼조",
+      "summaryKo": [
+        "미국 증시는 엔비디아 CEO의 상원 증언 뒤 변동성 장세 끝에 혼조로 마감했습니다.",
+        "다우는 0.2% 하락했고 S&P 500과 나스닥은 각각 0.06%, 0.34% 올랐다고 WSJ가 전했습니다."
+      ],
+      "url": "https://www.wsj.com/finance/stocks/u-s-stocks-mixed-after-nvidia-ceos-senate-testimony-e08c4470",
+      "publishedAt": "2026-12-03T21:54:00Z",
+      "access": "unknown",
+      "verification": "partial",
+      "id": "wsj:https://www.wsj.com/finance/stocks/u-s-stocks-mixed-after-nvidia-ceos-senate-testimony-e08c4470",
+      "collectedAt": "2026-12-05T00:11:01Z"
     }
   ]
 }
